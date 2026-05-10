@@ -1,0 +1,12 @@
+package com.estore.dto;
+
+import com.estore.entity.Role;
+import jakarta.validation.constraints.NotBlank;
+import jakarta.validation.constraints.NotNull;
+
+public record UserUpdateRequest(
+    @NotBlank String fullName,
+    @NotNull Role role,
+    @NotNull Boolean active
+) {
+}
